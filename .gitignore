@@ -1,0 +1,4 @@
+init/init
+rootfs/init
+vmlinuz-*
+initramfs.img
